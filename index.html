@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — Software Developer • Entrepreneur • Speaker</title>
+  <meta name="description" content="Portfolio of a software developer, entrepreneur, and public speaker in entrepreneurship.">
+  
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    
+    body {
+      font-family: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    
+    ::-webkit-scrollbar-thumb {
+      background: #1f2937;
+      border-radius: 999px;
+    }
+  </style>
+</head>
+
+<body class="bg-[#0b0d10] text-slate-200 selection:bg-white/10 antialiased">
+  
+  <!-- Navigation -->
+  <header class="fixed top-0 inset-x-0 z-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mt-4 flex items-center justify-between rounded-full border border-white/10 bg-black/30 backdrop-blur supports-[backdrop-filter]:bg-black/30 px-4 py-2">
+        <a href="#home" class="flex items-center gap-2">
+          <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+          <span class="text-sm md:text-base tracking-tight font-medium text-slate-100">Your Name</span>
+        </a>
+        <nav class="flex items-center gap-2 md:gap-6 text-xs md:text-sm">
+          <a href="#about" class="text-slate-300 hover:text-white transition-colors">About</a>
+          <a href="#timeline" class="text-slate-300 hover:text-white transition-colors">Timeline</a>
+          <a href="#portfolio" class="text-slate-300 hover:text-white transition-colors">Portfolio</a>
+          <a href="#contact" class="text-slate-300 hover:text-white transition-colors">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative min-h-screen w-full">
+    <!-- Background image -->
+    <img 
+      id="heroPhoto" 
+      src="img/splash.jpg" 
+      alt="Entrepreneur working late at a desk" 
+      class="absolute inset-0 h-full w-full object-cover object-center"
+    >
+    
+    <!-- Dark overlay -->
+    <div class="absolute inset-0 bg-gradient-to-tr from-black via-black/60 to-transparent"></div>    <!-- Content -->
+    <div class="relative z-10 flex min-h-screen items-end md:items-center">
+      <div class="mx-auto w-full max-w-7xl px-6 pb-24 md:pb-0">
+        <div class="max-w-3xl">
+          <p class="text-sm md:text-base text-slate-300 transition-all duration-700 delay-200 opacity-100 translate-y-0" data-animate="">
+            Software Developer • Entrepreneur • Public Speaker
+          </p>
+          
+          <h1 class="mt-3 text-[44px] leading-[1.05] md:text-6xl tracking-tight font-semibold text-white transition-all duration-700 delay-300 opacity-100 translate-y-0" data-animate="">
+            Building products, companies, and founders.
+          </h1>
+          
+          <p class="mt-4 text-base md:text-lg text-slate-300/90 max-w-2xl transition-all duration-700 delay-500 opacity-100 translate-y-0" data-animate="">
+            I craft scalable software, launch ventures, and speak on entrepreneurship—turning ideas into systems that compound.
+          </p>
+          <div class="mt-8 flex items-center gap-4 transition-all duration-700 delay-700 opacity-100 translate-y-0" data-animate="">
+            <a href="#about" class="group inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-5 py-2.5 text-sm font-medium text-white hover:bg-white/10 transition-colors">
+              Explore my work
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right h-4 w-4 transition-transform group-hover:translate-x-0.5">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#portfolio" class="inline-flex items-center gap-2 text-sm text-slate-300 hover:text-white transition">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="code-2" class="lucide lucide-code-2 h-4 w-4">
+                <path d="m18 16 4-4-4-4"></path>
+                <path d="m6 8-4 4 4 4"></path>
+                <path d="m14.5 4-5 16"></path>
+              </svg>
+              View portfolio
+            </a>
+          </div>
+        </div>
+        
+        <a href="#about" class="absolute left-1/2 -translate-x-1/2 bottom-6 inline-flex flex-col items-center text-slate-400 hover:text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mouse-pointer-2" class="lucide lucide-mouse-pointer-2 h-4 w-4">
+            <path d="M4.037 4.688a.495.495 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063z"></path>
+          </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevrons-down" class="lucide lucide-chevrons-down h-4 w-4 animate-bounce">
+            <path d="m7 6 5 5 5-5"></path>
+            <path d="m7 13 5 5 5-5"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="relative overflow-hidden py-28 md:py-36">
+    <div aria-hidden="true" class="pointer-events-none absolute -top-20 left-1/2 -translate-x-1/2 h-72 w-[48rem] rounded-full bg-emerald-500/10 blur-3xl"></div>
+    
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
+        <div class="md:col-span-6">
+          <h2 class="text-3xl md:text-4xl tracking-tight font-semibold text-white translate-y-4 transition-all duration-700 opacity-100 translate-y-0" data-animate="">
+            About
+          </h2>
+          
+          <p class="mt-4 text-slate-300/90 text-base md:text-lg leading-relaxed translate-y-4 transition-all duration-700 delay-150 opacity-100 translate-y-0" data-animate="">
+            I architect clean, resilient systems and guide founders on product, distribution, and leverage. My work spans developer tooling, fintech, and creator economy—always with a bias to ship and to teach what I learn.
+          </p>
+          <div class="mt-6 flex items-center gap-4 translate-y-4 transition-all duration-700 delay-300 opacity-100 translate-y-0" data-animate="">
+            <div class="rounded-full border border-white/10 p-3 bg-white/5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mic-2" class="lucide lucide-mic-2 h-5 w-5 text-emerald-400">
+                <path d="m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12"></path>
+                <path d="M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2-2.072-.356-2.775-3.369-1.5-4.5"></path>
+                <circle cx="16" cy="7" r="5"></circle>
+              </svg>
+            </div>
+            <p class="text-sm text-slate-400 max-w-md">
+              Keynotes and workshops on entrepreneurship, systems thinking, and developer velocity.
+            </p>
+          </div>
+        </div>
+        
+        <div class="md:col-span-6">
+          <div class="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-zinc-900 to-zinc-800">
+            <img 
+              src="img/about.jpg" 
+              alt="Minimal workspace" 
+              class="h-full w-full object-cover opacity-60"
+            >
+            <div class="absolute inset-0 bg-gradient-to-tr from-black/60 via-black/20 to-transparent"></div>
+            
+            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="h-10 w-10 rounded-full bg-emerald-500/10 ring-1 ring-emerald-500/30 flex items-center justify-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="sparkles" class="lucide lucide-sparkles h-5 w-5 text-emerald-400">
+                    <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path>
+                    <path d="M20 2v4"></path>
+                    <path d="M22 4h-4"></path>
+                    <circle cx="4" cy="20" r="2"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-sm font-medium text-white tracking-tight">Founder Focus</p>
+                  <p class="text-xs text-slate-400">Product • Distribution • Systems</p>
+                </div>
+              </div>
+              <div class="text-xs text-slate-400">Operating since 20XX</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" class="py-28 md:py-36">
+    <div class="mx-auto max-w-7xl px-6">
+      <h2 class="text-3xl md:text-4xl tracking-tight font-semibold text-white translate-y-4 transition-all duration-700 opacity-100 translate-y-0" data-animate="">
+        Journey
+      </h2>
+      
+      <p class="mt-3 text-slate-300/90 translate-y-4 transition-all duration-700 delay-150 opacity-100 translate-y-0" data-animate="">
+        Highlights across building, shipping, and speaking—items fade in as you scroll.
+      </p>      <div class="relative mt-12">
+        <!-- Vertical line -->
+        <div class="absolute left-4 md:left-1/2 md:-translate-x-px top-0 bottom-0 w-[2px] bg-gradient-to-b from-white/10 via-white/20 to-transparent"></div>
+
+        <div class="space-y-10">
+            <!-- Item -->
+            <div class="relative grid grid-cols-[2rem,1fr] md:grid-cols-[1fr,2rem,1fr] gap-6 items-start">
+              <div class="hidden md:block"></div>
+              <div class="flex items-center justify-center">
+                <div class="h-2.5 w-2.5 rounded-full bg-emerald-400 shadow-[0_0_0_3px_rgba(16,185,129,0.15)]"></div>
+              </div>
+              <div class="opacity-0 translate-y-6 transition-all duration-700 ease-out" data-reveal="">
+                <div class="rounded-xl border border-white/10 bg-white/5 p-5">
+                  <div class="flex items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="rocket" class="lucide lucide-rocket h-4 w-4 text-emerald-400"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg>
+                    <p class="text-sm text-slate-400">2018</p>
+                  </div>
+                  <h3 class="mt-2 text-lg tracking-tight font-semibold text-white">Launched first SaaS</h3>
+                  <p class="mt-2 text-slate-300/90 text-sm">
+                    Built, shipped, and grew a developer-facing tool to profitable revenue in 6 months.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item -->
+            <div class="relative grid grid-cols-[2rem,1fr] md:grid-cols-[1fr,2rem,1fr] gap-6 items-start">
+              <div class="opacity-0 translate-y-6 transition-all duration-700 ease-out md:order-1" data-reveal="">
+                <div class="rounded-xl border border-white/10 bg-white/5 p-5">
+                  <div class="flex items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mic-2" class="lucide lucide-mic-2 h-4 w-4 text-emerald-400"><path d="m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12"></path><path d="M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2-2.072-.356-2.775-3.369-1.5-4.5"></path><circle cx="16" cy="7" r="5"></circle></svg>
+                    <p class="text-sm text-slate-400">2019–Present</p>
+                  </div>
+                  <h3 class="mt-2 text-lg tracking-tight font-semibold text-white">Public speaking</h3>
+                  <p class="mt-2 text-slate-300/90 text-sm">
+                    Keynotes and workshops on entrepreneurship, product strategy, and compounding leverage.
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-center justify-center md:order-2">
+                <div class="h-2.5 w-2.5 rounded-full bg-emerald-400 shadow-[0_0_0_3px_rgba(16,185,129,0.15)]"></div>
+              </div>
+              <div class="md:order-3"></div>
+            </div>
+
+            <!-- Item -->
+            <div class="relative grid grid-cols-[2rem,1fr] md:grid-cols-[1fr,2rem,1fr] gap-6 items-start">
+              <div class="hidden md:block"></div>
+              <div class="flex items-center justify-center">
+                <div class="h-2.5 w-2.5 rounded-full bg-emerald-400 shadow-[0_0_0_3px_rgba(16,185,129,0.15)]"></div>
+              </div>
+              <div class="opacity-0 translate-y-6 transition-all duration-700 ease-out" data-reveal="">
+                <div class="rounded-xl border border-white/10 bg-white/5 p-5">
+                  <div class="flex items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="users" class="lucide lucide-users h-4 w-4 text-emerald-400"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                    <p class="text-sm text-slate-400">2021</p>
+                  </div>
+                  <h3 class="mt-2 text-lg tracking-tight font-semibold text-white">Founded an accelerator cohort</h3>
+                  <p class="mt-2 text-slate-300/90 text-sm">
+                    Mentored founders from idea to revenue with a focus on distribution-first building.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item -->
+            <div class="relative grid grid-cols-[2rem,1fr] md:grid-cols-[1fr,2rem,1fr] gap-6 items-start">
+              <div class="opacity-0 translate-y-6 transition-all duration-700 ease-out md:order-1" data-reveal="">
+                <div class="rounded-xl border border-white/10 bg-white/5 p-5">
+                  <div class="flex items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cpu" class="lucide lucide-cpu h-4 w-4 text-emerald-400"><path d="M12 20v2"></path><path d="M12 2v2"></path><path d="M17 20v2"></path><path d="M17 2v2"></path><path d="M2 12h2"></path><path d="M2 17h2"></path><path d="M2 7h2"></path><path d="M20 12h2"></path><path d="M20 17h2"></path><path d="M20 7h2"></path><path d="M7 20v2"></path><path d="M7 2v2"></path><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="8" y="8" width="8" height="8" rx="1"></rect></svg>
+                    <p class="text-sm text-slate-400">2023–Now</p>
+                  </div>
+                  <h3 class="mt-2 text-lg tracking-tight font-semibold text-white">AI-first product initiatives</h3>
+                  <p class="mt-2 text-slate-300/90 text-sm">
+                    Shipping tools that blend reasoning, automation, and crisp UX to unlock leverage.
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-center justify-center md:order-2">
+                <div class="h-2.5 w-2.5 rounded-full bg-emerald-400 shadow-[0_0_0_3px_rgba(16,185,129,0.15)]"></div>
+              </div>
+              <div class="md:order-3"></div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="py-28 md:py-36">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="flex items-end justify-between gap-6">
+        <div>
+          <h2 class="text-3xl md:text-4xl tracking-tight font-semibold text-white translate-y-4 transition-all duration-700 opacity-100 translate-y-0" data-animate="">
+            Portfolio
+          </h2>
+          <p class="mt-3 text-slate-300/90 translate-y-4 transition-all duration-700 delay-150 opacity-100 translate-y-0" data-animate="">
+            Selected work across code, talks, and companies.
+          </p>
+        </div>
+        <a href="#contact" class="hidden md:inline-flex items-center gap-2 text-sm text-slate-300 hover:text-white transition">
+          Get in touch
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right h-4 w-4">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Vibe Coding -->
+        <article class="group rounded-2xl border border-white/10 bg-white/5 overflow-hidden opacity-0 translate-y-6 transition-all duration-700" data-reveal="">
+          <div class="relative">
+            <img 
+              src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg" 
+              alt="Code editor" 
+              class="h-40 w-full object-cover opacity-80 group-hover:opacity-100 transition"
+            >
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-black/10 to-transparent"></div>
+          </div>
+          <div class="p-5">
+            <div class="flex items-center gap-2 text-emerald-400">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="code-2" class="lucide lucide-code-2 h-4 w-4">
+                <path d="m18 16 4-4-4-4"></path>
+                <path d="m6 8-4 4 4 4"></path>
+                <path d="m14.5 4-5 16"></path>
+              </svg>
+              <span class="text-xs uppercase tracking-wide">Vibe Coding</span>
+            </div>
+            <h3 class="mt-2 text-lg tracking-tight font-semibold text-white">Developer tooling & live sessions</h3>
+            <p class="mt-2 text-sm text-slate-300/90">Interactive coding with focus on flow, clarity, and high-signal patterns.</p>
+          </div>
+        </article>
+
+        <!-- Presentations -->
+        <article class="group rounded-2xl border border-white/10 bg-white/5 overflow-hidden opacity-0 translate-y-6 transition-all duration-700 delay-75" data-reveal="">
+          <div class="relative">
+            <img 
+              src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1200&auto=format&fit=crop" 
+              alt="Presentation" 
+              class="h-40 w-full object-cover opacity-80 group-hover:opacity-100 transition"
+            >
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-black/10 to-transparent"></div>
+            </div>
+            <div class="p-5">
+              <div class="flex items-center gap-2 text-emerald-400">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mic-2" class="lucide lucide-mic-2 h-4 w-4"><path d="m11 7.601-5.994 8.19a1 1 0 0 0 .1 1.298l.817.818a1 1 0 0 0 1.314.087L15.09 12"></path><path d="M16.5 21.174C15.5 20.5 14.372 20 13 20c-2.058 0-3.928 2.356-6 2-2.072-.356-2.775-3.369-1.5-4.5"></path><circle cx="16" cy="7" r="5"></circle></svg>
+                <span class="text-xs uppercase tracking-wide">Presentations</span>
+              </div>
+              <h3 class="mt-2 text-lg tracking-tight font-semibold text-white">Talks &amp; workshops</h3>
+              <p class="mt-2 text-sm text-slate-300/90">Entrepreneurship, systems thinking, distribution-first building.</p>
+            </div>
+          </article>
+
+          <!-- Web Development -->
+          <article class="group rounded-2xl border border-white/10 bg-white/5 overflow-hidden opacity-0 translate-y-6 transition-all duration-700 delay-150" data-reveal="">
+            <div class="relative">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="Web dev" class="h-40 w-full object-cover opacity-80 group-hover:opacity-100 transition">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-black/10 to-transparent"></div>
+            </div>
+            <div class="p-5">
+              <div class="flex items-center gap-2 text-emerald-400">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="laptop" class="lucide lucide-laptop h-4 w-4"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"></path><path d="M20.054 15.987H3.946"></path></svg>
+                <span class="text-xs uppercase tracking-wide">Web Development</span>
+              </div>
+              <h3 class="mt-2 text-lg tracking-tight font-semibold text-white">Scalable, accessible products</h3>
+              <p class="mt-2 text-sm text-slate-300/90">From concept to production with crisp UX and reliable systems.</p>
+            </div>
+          </article>
+
+          <!-- Company Businesses -->
+          <article class="group rounded-2xl border border-white/10 bg-white/5 overflow-hidden opacity-0 translate-y-6 transition-all duration-700 delay-200" data-reveal="">
+            <div class="relative">
+              <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="Business" class="h-40 w-full object-cover opacity-80 group-hover:opacity-100 transition">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-black/10 to-transparent"></div>
+            </div>
+            <div class="p-5">
+              <div class="flex items-center gap-2 text-emerald-400">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="building-2" class="lucide lucide-building-2 h-4 w-4"><path d="M10 12h4"></path><path d="M10 8h4"></path><path d="M14 21v-3a2 2 0 0 0-4 0v3"></path><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"></path></svg>
+                <span class="text-xs uppercase tracking-wide">Company Businesses</span>
+              </div>
+              <h3 class="mt-2 text-lg tracking-tight font-semibold text-white">Bootstrapped &amp; venture-backed</h3>
+              <p class="mt-2 text-sm text-slate-300/90">Operating and advising companies with a bias to ship.</p>
+            </div>
+          </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Card -->
+  <section id="contact" class="relative py-28 md:py-40">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="relative mx-auto max-w-xl">
+        <!-- Soft shadow under the card -->
+        <div aria-hidden="true" class="absolute left-1/2 top-1/2 -z-10 -translate-x-1/2 -translate-y-1/2 h-10 w-[70%] rounded-full bg-black/60 blur-2xl"></div>
+
+        <div class="mx-auto w-full rounded-2xl border border-white/10 bg-gradient-to-br from-zinc-900 to-zinc-800 p-6 sm:p-8">
+          <div class="flex items-start justify-between">
+            <div>
+              <h3 class="text-xl tracking-tight font-semibold text-white">Your Name</h3>
+              <p class="mt-1 text-sm text-slate-400">Entrepreneur • Software Developer</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <a href="https://www.linkedin.com/in/your-handle" target="_blank" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 hover:bg-white/10 transition">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="linkedin" class="lucide lucide-linkedin h-4 w-4 text-slate-200">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect width="4" height="12" x="2" y="9"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </a>
+              <a href="mailto:you@example.com" class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 hover:bg-white/10 transition">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mail" class="lucide lucide-mail h-4 w-4 text-slate-200">
+                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
+            <div class="rounded-lg border border-white/10 bg-black/20 p-3">
+              <p class="text-slate-400">Email</p>
+              <a href="mailto:you@example.com" class="mt-1 block font-medium text-white tracking-tight">you@example.com</a>
+            </div>
+            <div class="rounded-lg border border-white/10 bg-black/20 p-3">
+              <p class="text-slate-400">LinkedIn</p>
+              <a href="https://www.linkedin.com/in/your-handle" target="_blank" class="mt-1 block font-medium text-white tracking-tight">/in/your-handle</a>
+            </div>
+            <div class="rounded-lg border border-white/10 bg-black/20 p-3">
+              <p class="text-slate-400">Role</p>
+              <p class="mt-1 font-medium text-white tracking-tight">Entrepreneur</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <footer class="mt-16 text-center text-xs text-slate-500">
+      © <span id="year">2025</span> Your Name. All rights reserved.
+    </footer>
+  </section>
+
+  <!-- Scripts: animations + icons -->
+  <script>
+    // Initialize lucide icons
+    lucide.createIcons();
+
+    // Update year dynamically
+    document.getElementById('year').textContent = new Date().getFullYear();    // In-view reveal animations for scroll-triggered elements
+    const revealNodes = document.querySelectorAll('[data-reveal]');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.remove('opacity-0', 'translate-y-6');
+          e.target.classList.add('opacity-100', 'translate-y-0');
+          e.target.style.transitionDelay = (e.target.dataset.delay || 0) + 'ms';
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    revealNodes.forEach((n) => {
+      n.classList.add('opacity-0', 'translate-y-6');
+      io.observe(n);
+    });
+
+    // Hero intro animation on page load
+    const introNodes = document.querySelectorAll('[data-animate]');
+    window.addEventListener('load', () => {
+      introNodes.forEach((n, i) => {
+        setTimeout(() => {
+          n.classList.remove('opacity-0', 'translate-y-2');
+          n.classList.add('opacity-100', 'translate-y-0');
+        }, 120 + i * 80);
+      });
+    });
+
+    // Fallback image for hero photo
+    const hero = document.getElementById('heroPhoto');
+    hero.addEventListener('error', () => {
+      hero.src = 'https://images.unsplash.com/photo-1519455953755-af066f52f1ea?q=80&w=1920&auto=format&fit=crop';
+    });
+  </script>
+
+</body>
+</html>
